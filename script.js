@@ -25,8 +25,8 @@ document.addEventListener("mousemove", function (e) {
   const centerX = rect.left + rect.width / 2;
   const centerY = rect.top + rect.height / 2;
 
-  const dx = (e.clientX - centerX) / 180;
-  const dy = (e.clientY - centerY) / 180;
+  const dx = (e.clientX - centerX) / 60;
+  const dy = (e.clientY - centerY) / 60;
 
   const moveX = Math.max(-4, Math.min(4, dx));
   const moveY = Math.max(-4, Math.min(4, dy));
