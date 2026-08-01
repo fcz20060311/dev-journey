@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>初时春的个人页面</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="#top" class="logo">初时春</a>
+    <div class="nav-links">
+      <a href="#about">关于我</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">项目</a>
+      <a href="#contact">联系我</a>
+    </div>
+  </nav>
+  <div class="container" id="top">
+    <div class="profile">
+      <button class="theme-toggle" onclick="toggleTheme()">切换主题</button>
+
+      <div class="avatar">初</div>
+      <p class="eyebrow">大三学生 · 练习前端 / 后端 / AI</p>
+      <h1>你好，我是初时春</h1>
+      <p>江西财经大学 - 软件工程专业</p>
+
+      <div class="buttons">
+        <a class="btn primary" href="#skills">查看技能</a>
+        <a class="btn secondary" href="#about">了解更多</a>
+      </div>
+
+      <div class="links">
+        <a href="https://github.com/fcz20060311">GitHub</a>
+        <a href="mailto:your@email.com">邮箱</a>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <h2>关于我</h2>
+      <div class="card">
+        <p>
+          我是江西财经大学软件工程专业的一名学生，
+          目前正在学习前端、后端和 AI 应用开发。
+        </p>
+        <p>
+          我希望通过做项目，把自己的学习过程变成真正能展示给别人看的作品。
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>我正在学的内容</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>前端</h3>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>后端</h3>
+          <div class="tags">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MyBatis</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>数据库</h3>
+          <div class="tags">
+            <span>MySQL</span>
+            <span>SQL</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>项目能力</h3>
+          <div class="tags">
+            <span>Git</span>
+            <span>VS Code</span>
+            <span>调试</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <h2>我的项目</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>个人主页</h3>
+          <p>这是我用 HTML、CSS、JavaScript 做的第一个个人主页项目。</p>
+        </div>
+        <div class="card">
+          <h3>博客系统</h3>
+          <p>后续我会把它升级成一个可发布文章的前后端项目。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>联系我</h2>
+      <div class="card">
+        <p>如果你也在学习前端、后端或 AI,欢迎交流。</p>
+        <div class="links">
+          <a href="mailto:your@email.com">邮箱</a>
+          <a href="https://github.com/fcz20060311">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <p>@ 2026 初时春 | 让学习变成作品</p>
+    </div>
+
+    <script src="script.js"></script>
+  </div>
+
+  <div class="desk-pet" id="deskPet" aria-label="塔菲喵桌宠">
+    <div class="pet-ear ear-left"></div>
+    <div class="pet-ear ear-right"></div>
+    <div class="pet-face">
+      <div class="pet-eye eye-left">
+        <span class="pupil"></span>
+      </div>
+      <div class="pet-eye eye-right">
+        <span class="pupil"></span>
+      </div>
+      <div class="pet-nose"></div>
+      <div class="pet-mouth"></div>
+    </div>
+  </div>
+</body>
+
+</html>
