@@ -15,7 +15,7 @@ function toggleTheme() {
   }
 }
 
-const deskPet = document.getElementById("desk-pet");
+const deskPet = document.getElementById("deskPet");
 const pupils = document.querySelectorAll(".pupil");
 
 document.addEventListener("mousemove", function (e) {
@@ -25,13 +25,13 @@ document.addEventListener("mousemove", function (e) {
   const centerX = rect.left + rect.width / 2;
   const centerY = rect.top + rect.height / 2;
 
-  const dx = (e.clientx - centerX) / 180;
+  const dx = (e.clientX - centerX) / 180;
   const dy = (e.clientY - centerY) / 180;
 
   const moveX = Math.max(-4, Math.min(4, dx));
   const moveY = Math.max(-4, Math.min(4, dy));
 
   pupils.forEach(function (pupil) {
-    pupil.computedStyleMap.transform = "translate(${moveX}px,$(moveY)px)";
+    pupil.style.transform = `translate(${moveX}px, ${moveY}px)`;
   });
 });
