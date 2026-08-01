@@ -22,5 +22,16 @@ document.addEventListener("mousemove", function (e) {
   if (!deskPet) return;
 
   const rect = deskPet.getBoundingClientRect();
-  const centerX = rect.left;
+  const centerX = rect.left + rect.width / 2;
+  const centerY = rect.top + rect.height / 2;
+
+  const dx = (e.clientx - centerX) / 180;
+  const dy = (e.clientY - centerY) / 180;
+
+  const moveX = Math.max(-4, Math.min(4, dx));
+  const moveY = Math.max(-4, Math.min(4, dy));
+
+  pupils.forEach(function (pupil) {
+    pupil.computedStyleMap.transform = "translate(${moveX}px,$(moveY)px)";
+  });
 });
