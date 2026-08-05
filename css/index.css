@@ -309,3 +309,22 @@ body.light .pet-ear {
     transform: translateY(-6px);
   }
 }
+
+/* 猫猫雨落下 */
+.cat-rain{
+  position:fixed;
+  top:-50px;
+  z-index:9999;
+  pointer-events:none;
+  width:40px;
+  height:40px;
+  background-size:contain;
+  background-repeat:no-repeat;
+  font-size:20px;
+  animation: catFall linear infinite;
+}
+
+@keyframes catFall {
+  0%   { transform: translateY(0) translateX(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) translateX(var(--drift)) rotate(360deg); opacity: 0; }
+}
